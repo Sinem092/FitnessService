@@ -1,0 +1,15 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Launch FitnessService.Host",
+            "type": "coreclr",
+            "request": "launch",
+            "preLaunchTask": "build",
+            "program": "${workspaceFolder}/FitnessService.Host/bin/Debug/net9.0/FitnessService.Host.dll",
+            "args": [],
+            "cwd": "${workspaceFolder}/FitnessService.Host",
+            "stopAtEntry": false
+        }
+    ]
+}
